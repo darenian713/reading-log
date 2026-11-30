@@ -5,5 +5,5 @@
  * 아래 따옴표 안에 붙여 넣고 저장(Commit)하세요. 1~2분 뒤 사이트에 반영됩니다.
  */
 window.APP_CONFIG = {
-  apiUrl: '',
+  apiUrl: 'https://script.google.com/macros/s/AKfycbznNrMwLmlGUiQ3b6_fQiUmOPvVJy8b3yR7drPRQyXkupFHREszrefO0CIBo0RzdTOUJg/exec',
 };
