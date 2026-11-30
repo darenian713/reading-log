@@ -16,7 +16,7 @@ const PORT = Number(process.env.PORT || 8080);
 const BASE = 'http://localhost:' + PORT;
 const SRC = path.join(__dirname, '..', 'apps-script');
 const WEB = path.join(__dirname, '..', 'web');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
 const SEED = process.env.SEED !== '0';
 
 const shim = createShim({ baseUrl: BASE });
